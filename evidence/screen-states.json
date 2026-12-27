@@ -1,0 +1,512 @@
+{
+  "source": "deterministic replay seed 20261227 on tag v0.3",
+  "rows": 22,
+  "states": [
+    {
+      "frame": 0,
+      "timestamp_ms": 0,
+      "scene_id": "S02_SORT",
+      "item_id": 1,
+      "action": "chooseCategory:keys",
+      "screen": {
+        "hud_score": 0,
+        "hud_day": 1,
+        "hud_done": 0,
+        "hud_sat": 100,
+        "item_name": "图书馆借阅证",
+        "phase": "sort",
+        "canvas_hash": "canvas:1:sort:0"
+      },
+      "result": {
+        "score": 0,
+        "sat": 100,
+        "pos": 0,
+        "phase": "claim",
+        "outcome": "sort_ok"
+      }
+    },
+    {
+      "frame": 10,
+      "timestamp_ms": 166.67,
+      "scene_id": "S03_MATCH",
+      "item_id": 1,
+      "action": "chooseClaim:罗同学",
+      "screen": {
+        "hud_score": 0,
+        "hud_day": 1,
+        "hud_done": 0,
+        "hud_sat": 100,
+        "item_name": "图书馆借阅证",
+        "phase": "claim",
+        "canvas_hash": "canvas:1:claim:0"
+      },
+      "result": {
+        "score": 120,
+        "sat": 100,
+        "pos": 1,
+        "phase": "sort",
+        "outcome": "return_ok"
+      }
+    },
+    {
+      "frame": 20,
+      "timestamp_ms": 333.33,
+      "scene_id": "S02_SORT",
+      "item_id": 2,
+      "action": "chooseCategory:umbrella",
+      "screen": {
+        "hud_score": 120,
+        "hud_day": 1,
+        "hud_done": 1,
+        "hud_sat": 100,
+        "item_name": "藏青折叠伞",
+        "phase": "sort",
+        "canvas_hash": "canvas:2:sort:120"
+      },
+      "result": {
+        "score": 120,
+        "sat": 100,
+        "pos": 1,
+        "phase": "claim",
+        "outcome": "sort_ok"
+      }
+    },
+    {
+      "frame": 30,
+      "timestamp_ms": 500,
+      "scene_id": "S03_MATCH",
+      "item_id": 2,
+      "action": "chooseClaim:林同学",
+      "screen": {
+        "hud_score": 120,
+        "hud_day": 1,
+        "hud_done": 1,
+        "hud_sat": 100,
+        "item_name": "藏青折叠伞",
+        "phase": "claim",
+        "canvas_hash": "canvas:2:claim:120"
+      },
+      "result": {
+        "score": 239,
+        "sat": 100,
+        "pos": 2,
+        "phase": "sort",
+        "outcome": "return_ok"
+      }
+    },
+    {
+      "frame": 40,
+      "timestamp_ms": 666.67,
+      "scene_id": "S02_SORT",
+      "item_id": 3,
+      "action": "chooseCategory:stationery",
+      "screen": {
+        "hud_score": 239,
+        "hud_day": 1,
+        "hud_done": 2,
+        "hud_sat": 100,
+        "item_name": "金属钢笔",
+        "phase": "sort",
+        "canvas_hash": "canvas:3:sort:239"
+      },
+      "result": {
+        "score": 239,
+        "sat": 100,
+        "pos": 2,
+        "phase": "claim",
+        "outcome": "sort_ok"
+      }
+    },
+    {
+      "frame": 50,
+      "timestamp_ms": 833.33,
+      "scene_id": "S03_MATCH",
+      "item_id": 3,
+      "action": "chooseClaim:孙同学",
+      "screen": {
+        "hud_score": 239,
+        "hud_day": 1,
+        "hud_done": 2,
+        "hud_sat": 100,
+        "item_name": "金属钢笔",
+        "phase": "claim",
+        "canvas_hash": "canvas:3:claim:239"
+      },
+      "result": {
+        "score": 357,
+        "sat": 100,
+        "pos": 3,
+        "phase": "sort",
+        "outcome": "return_ok"
+      }
+    },
+    {
+      "frame": 60,
+      "timestamp_ms": 1000,
+      "scene_id": "S02_SORT",
+      "item_id": 4,
+      "action": "chooseCategory:umbrella",
+      "screen": {
+        "hud_score": 357,
+        "hud_day": 1,
+        "hud_done": 3,
+        "hud_sat": 100,
+        "item_name": "Type-C 数据线",
+        "phase": "sort",
+        "canvas_hash": "canvas:4:sort:357"
+      },
+      "result": {
+        "score": 357,
+        "sat": 95,
+        "pos": 3,
+        "phase": "sort",
+        "outcome": "sort_wrong"
+      }
+    },
+    {
+      "frame": 70,
+      "timestamp_ms": 1166.67,
+      "scene_id": "S02_SORT",
+      "item_id": 4,
+      "action": "chooseCategory:electronics",
+      "screen": {
+        "hud_score": 357,
+        "hud_day": 1,
+        "hud_done": 3,
+        "hud_sat": 95,
+        "item_name": "Type-C 数据线",
+        "phase": "sort",
+        "canvas_hash": "canvas:4:sort:357"
+      },
+      "result": {
+        "score": 357,
+        "sat": 95,
+        "pos": 3,
+        "phase": "claim",
+        "outcome": "sort_ok"
+      }
+    },
+    {
+      "frame": 80,
+      "timestamp_ms": 1333.33,
+      "scene_id": "S03_MATCH",
+      "item_id": 4,
+      "action": "chooseClaim:胡同学",
+      "screen": {
+        "hud_score": 357,
+        "hud_day": 1,
+        "hud_done": 3,
+        "hud_sat": 95,
+        "item_name": "Type-C 数据线",
+        "phase": "claim",
+        "canvas_hash": "canvas:4:claim:357"
+      },
+      "result": {
+        "score": 474,
+        "sat": 95,
+        "pos": 4,
+        "phase": "sort",
+        "outcome": "return_ok"
+      }
+    },
+    {
+      "frame": 90,
+      "timestamp_ms": 1500,
+      "scene_id": "S02_SORT",
+      "item_id": 5,
+      "action": "chooseCategory:stationery",
+      "screen": {
+        "hud_score": 474,
+        "hud_day": 1,
+        "hud_done": 4,
+        "hud_sat": 95,
+        "item_name": "空白练习册",
+        "phase": "sort",
+        "canvas_hash": "canvas:5:sort:474"
+      },
+      "result": {
+        "score": 474,
+        "sat": 95,
+        "pos": 4,
+        "phase": "claim",
+        "outcome": "sort_ok"
+      }
+    },
+    {
+      "frame": 100,
+      "timestamp_ms": 1666.67,
+      "scene_id": "S03_MATCH",
+      "item_id": 5,
+      "action": "chooseClaim:郑同学",
+      "screen": {
+        "hud_score": 474,
+        "hud_day": 1,
+        "hud_done": 4,
+        "hud_sat": 95,
+        "item_name": "空白练习册",
+        "phase": "claim",
+        "canvas_hash": "canvas:5:claim:474"
+      },
+      "result": {
+        "score": 590,
+        "sat": 95,
+        "pos": 5,
+        "phase": "sort",
+        "outcome": "return_ok"
+      }
+    },
+    {
+      "frame": 110,
+      "timestamp_ms": 1833.33,
+      "scene_id": "S02_SORT",
+      "item_id": 6,
+      "action": "chooseCategory:keys",
+      "screen": {
+        "hud_score": 590,
+        "hud_day": 1,
+        "hud_done": 5,
+        "hud_sat": 95,
+        "item_name": "自行车钥匙",
+        "phase": "sort",
+        "canvas_hash": "canvas:6:sort:590"
+      },
+      "result": {
+        "score": 590,
+        "sat": 95,
+        "pos": 5,
+        "phase": "claim",
+        "outcome": "sort_ok"
+      }
+    },
+    {
+      "frame": 120,
+      "timestamp_ms": 2000,
+      "scene_id": "S03_MATCH",
+      "item_id": 6,
+      "action": "chooseClaim:高同学",
+      "screen": {
+        "hud_score": 590,
+        "hud_day": 1,
+        "hud_done": 5,
+        "hud_sat": 95,
+        "item_name": "自行车钥匙",
+        "phase": "claim",
+        "canvas_hash": "canvas:6:claim:590"
+      },
+      "result": {
+        "score": 705,
+        "sat": 95,
+        "pos": 6,
+        "phase": "sort",
+        "outcome": "return_ok"
+      }
+    },
+    {
+      "frame": 130,
+      "timestamp_ms": 2166.67,
+      "scene_id": "S02_SORT",
+      "item_id": 7,
+      "action": "chooseCategory:electronics",
+      "screen": {
+        "hud_score": 705,
+        "hud_day": 1,
+        "hud_done": 6,
+        "hud_sat": 95,
+        "item_name": "蓝牙耳机盒",
+        "phase": "sort",
+        "canvas_hash": "canvas:7:sort:705"
+      },
+      "result": {
+        "score": 705,
+        "sat": 95,
+        "pos": 6,
+        "phase": "claim",
+        "outcome": "sort_ok"
+      }
+    },
+    {
+      "frame": 140,
+      "timestamp_ms": 2333.33,
+      "scene_id": "S03_MATCH",
+      "item_id": 7,
+      "action": "chooseClaim:马同学",
+      "screen": {
+        "hud_score": 705,
+        "hud_day": 1,
+        "hud_done": 6,
+        "hud_sat": 95,
+        "item_name": "蓝牙耳机盒",
+        "phase": "claim",
+        "canvas_hash": "canvas:7:claim:705"
+      },
+      "result": {
+        "score": 819,
+        "sat": 95,
+        "pos": 7,
+        "phase": "sort",
+        "outcome": "return_ok"
+      }
+    },
+    {
+      "frame": 150,
+      "timestamp_ms": 2500,
+      "scene_id": "S02_SORT",
+      "item_id": 8,
+      "action": "chooseCategory:stationery",
+      "screen": {
+        "hud_score": 819,
+        "hud_day": 1,
+        "hud_done": 7,
+        "hud_sat": 95,
+        "item_name": "红色雨衣",
+        "phase": "sort",
+        "canvas_hash": "canvas:8:sort:819"
+      },
+      "result": {
+        "score": 819,
+        "sat": 90,
+        "pos": 7,
+        "phase": "sort",
+        "outcome": "sort_wrong"
+      }
+    },
+    {
+      "frame": 160,
+      "timestamp_ms": 2666.67,
+      "scene_id": "S02_SORT",
+      "item_id": 8,
+      "action": "chooseCategory:umbrella",
+      "screen": {
+        "hud_score": 819,
+        "hud_day": 1,
+        "hud_done": 7,
+        "hud_sat": 90,
+        "item_name": "红色雨衣",
+        "phase": "sort",
+        "canvas_hash": "canvas:8:sort:819"
+      },
+      "result": {
+        "score": 819,
+        "sat": 90,
+        "pos": 7,
+        "phase": "claim",
+        "outcome": "sort_ok"
+      }
+    },
+    {
+      "frame": 170,
+      "timestamp_ms": 2833.33,
+      "scene_id": "S03_MATCH",
+      "item_id": 8,
+      "action": "chooseClaim:陈同学",
+      "screen": {
+        "hud_score": 819,
+        "hud_day": 1,
+        "hud_done": 7,
+        "hud_sat": 90,
+        "item_name": "红色雨衣",
+        "phase": "claim",
+        "canvas_hash": "canvas:8:claim:819"
+      },
+      "result": {
+        "score": 932,
+        "sat": 90,
+        "pos": 8,
+        "phase": "sort",
+        "outcome": "return_ok"
+      }
+    },
+    {
+      "frame": 180,
+      "timestamp_ms": 3000,
+      "scene_id": "S02_SORT",
+      "item_id": 9,
+      "action": "chooseCategory:umbrella",
+      "screen": {
+        "hud_score": 932,
+        "hud_day": 1,
+        "hud_done": 8,
+        "hud_sat": 90,
+        "item_name": "透明长柄伞",
+        "phase": "sort",
+        "canvas_hash": "canvas:9:sort:932"
+      },
+      "result": {
+        "score": 932,
+        "sat": 90,
+        "pos": 8,
+        "phase": "claim",
+        "outcome": "sort_ok"
+      }
+    },
+    {
+      "frame": 190,
+      "timestamp_ms": 3166.67,
+      "scene_id": "S03_MATCH",
+      "item_id": 9,
+      "action": "chooseClaim:周同学",
+      "screen": {
+        "hud_score": 932,
+        "hud_day": 1,
+        "hud_done": 8,
+        "hud_sat": 90,
+        "item_name": "透明长柄伞",
+        "phase": "claim",
+        "canvas_hash": "canvas:9:claim:932"
+      },
+      "result": {
+        "score": 1044,
+        "sat": 90,
+        "pos": 9,
+        "phase": "sort",
+        "outcome": "return_ok"
+      }
+    },
+    {
+      "frame": 200,
+      "timestamp_ms": 3333.33,
+      "scene_id": "S02_SORT",
+      "item_id": 10,
+      "action": "chooseCategory:keys",
+      "screen": {
+        "hud_score": 1044,
+        "hud_day": 1,
+        "hud_done": 9,
+        "hud_sat": 90,
+        "item_name": "校园一卡通",
+        "phase": "sort",
+        "canvas_hash": "canvas:10:sort:1044"
+      },
+      "result": {
+        "score": 1044,
+        "sat": 90,
+        "pos": 9,
+        "phase": "claim",
+        "outcome": "sort_ok"
+      }
+    },
+    {
+      "frame": 210,
+      "timestamp_ms": 3500,
+      "scene_id": "S03_MATCH",
+      "item_id": 10,
+      "action": "chooseClaim:何同学",
+      "screen": {
+        "hud_score": 1044,
+        "hud_day": 1,
+        "hud_done": 9,
+        "hud_sat": 90,
+        "item_name": "校园一卡通",
+        "phase": "claim",
+        "canvas_hash": "canvas:10:claim:1044"
+      },
+      "result": {
+        "score": 1155,
+        "sat": 90,
+        "pos": 10,
+        "phase": "done",
+        "outcome": "return_ok"
+      }
+    }
+  ]
+}

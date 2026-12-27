@@ -3,12 +3,12 @@
 ## 结构与格式
 - `brief.md`：原始需求与交付口径
 - `design/scene-map.md`：版本-场景事件表与时间戳对齐口径
-- `reviews/player-reviews.md`：10 条四维评分与体验记录（Markdown 表，UTF-8）
-- `issues/bug-reproduction.md`：6 条问题与 Bug 复现单（含 tag、scene_id、复现步骤、期望/实际、状态）
+- `reviews/player-reviews.md`：12 条五维评分（可玩性/交互/视觉/稳定性/商业化完成度）与体验记录（Markdown 表，UTF-8）
+- `issues/bug-reproduction.md`：8 条问题与 Bug 复现单（含 tag、scene_id、复现步骤、期望/实际、状态）
 - `CHECKLIST.md` / `MANIFEST.md` / `SUPPLY.md` / `PROVENANCE.md` / `CHECKSUMS.sha256` / `LICENSE`
 
 ## 复核方式
-被评工程 `game-engine-lost-and-found` 见配套公开仓库；在干净目录按 tag 检出并执行：
+被评工程公开仓库：https://github.com/shenglihalisen/clawhunt-game-lost-and-found （tag `v0.1` / `v0.2` / `v0.3`）。在干净目录克隆后按 tag 检出并执行：
 ```sh
 git checkout v0.3
 cd src && python -m http.server 8080

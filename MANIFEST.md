@@ -11,6 +11,8 @@
 | SUPPLY.md | Markdown |
 | brief.md | Markdown |
 | design/scene-map.md | Markdown |
+| evidence/screenshot-list.md | Markdown |
+| evidence/verify-output.json | 纯文本 |
 | issues/bug-reproduction.md | Markdown |
 | reviews/player-reviews.md | Markdown |
 | MANIFEST.md | Markdown |
